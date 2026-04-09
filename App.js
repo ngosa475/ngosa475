@@ -12,20 +12,19 @@ import { StatusBar as ExpoStatusBar } from 'expo-status-bar';
 
 const services = [
   {
-    title: 'Instant Personal Loans',
-    description: 'Apply for short-term and salary-backed loans directly from your phone.'
+    title: 'Local Order Financing',
+    description:
+      'Get working capital to fulfill confirmed local purchase orders from supermarkets, corporates, and institutions in Zambia.'
   },
   {
-    title: 'Savings Goals',
-    description: 'Create and track savings targets in ZMW for school fees, rent, or business growth.'
+    title: 'Invoice Discounting',
+    description:
+      'Unlock cash tied up in approved invoices so your business can keep operating while you wait for customer payment.'
   },
   {
-    title: 'Bill Payments',
-    description: 'Pay ZESCO, water, and mobile bundles securely from your Quest wallet.'
-  },
-  {
-    title: 'Branch & Agent Locator',
-    description: 'Find nearby Quest Financial Services support points across Zambia.'
+    title: 'Advance Loans',
+    description:
+      'Access quick advance loans with clear repayment terms and mobile-first disbursement to support urgent needs.'
   }
 ];
 
@@ -39,23 +38,26 @@ export default function App() {
         <View style={styles.headerCard}>
           <Text style={styles.brand}>Quest Financial Services</Text>
           <Text style={styles.location}>Zambia</Text>
-          <Text style={styles.tagline}>Smart, secure and inclusive financial services for everyone.</Text>
+          <Text style={styles.tagline}>Finance built for growing Zambian businesses.</Text>
           <TouchableOpacity style={styles.primaryButton}>
-            <Text style={styles.primaryButtonText}>Open an Account</Text>
+            <Text style={styles.primaryButtonText}>Start Application</Text>
           </TouchableOpacity>
         </View>
 
-        <Text style={styles.sectionTitle}>Popular Services</Text>
+        <Text style={styles.sectionTitle}>Core Services</Text>
 
         {services.map((service) => (
           <View key={service.title} style={styles.serviceCard}>
             <Text style={styles.serviceTitle}>{service.title}</Text>
             <Text style={styles.serviceDescription}>{service.description}</Text>
+            <TouchableOpacity style={styles.secondaryButton}>
+              <Text style={styles.secondaryButtonText}>Learn More</Text>
+            </TouchableOpacity>
           </View>
         ))}
 
         <View style={styles.footerCard}>
-          <Text style={styles.footerTitle}>Need help?</Text>
+          <Text style={styles.footerTitle}>Talk to a Relationship Officer</Text>
           <Text style={styles.footerText}>Call: +260 000 000 000</Text>
           <Text style={styles.footerText}>Email: support@questfinancial.co.zm</Text>
         </View>
@@ -134,6 +136,19 @@ const styles = StyleSheet.create({
     marginTop: 6,
     fontSize: 14,
     lineHeight: 20
+  },
+  secondaryButton: {
+    marginTop: 12,
+    alignSelf: 'flex-start',
+    backgroundColor: '#E8EEF9',
+    borderRadius: 999,
+    paddingVertical: 8,
+    paddingHorizontal: 14
+  },
+  secondaryButtonText: {
+    color: '#0A1F44',
+    fontWeight: '600',
+    fontSize: 13
   },
   footerCard: {
     marginTop: 8,
