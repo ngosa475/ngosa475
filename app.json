@@ -1,0 +1,9 @@
+{
+  "expo": {
+    "name": "Quest Financial Services",
+    "slug": "quest-financial-services-zm",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "assetBundlePatterns": ["**/*"]
+  }
+}
