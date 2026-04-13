@@ -1,15 +1,15 @@
 # Quest Financial Services Zambia - Mobile App Starter
 
-This repository contains a starter **Expo React Native** mobile app for **Quest Financial Services (Zambia)**.
+This repository contains an **Expo React Native** mobile app concept for **Quest Financial Services (Zambia)** with an MTN-style visual direction (yellow/blue, bold cards, simple CTA flow) but tailored for financial services.
 
-## Features in this starter
-- Branded home screen for Quest Financial Services Zambia.
-- Three core service cards:
-  - Local order financing
-  - Invoice discounting
-  - Advance loans
-- Quick call-to-action buttons for service exploration and application start.
-- Contact/help section for relationship officer support.
+## Product direction implemented
+- Premium home experience with strong yellow/blue brand contrast.
+- Funding products for business customers:
+  - Approved Order Finance
+  - Invoice Discounting
+  - Advance Loans
+- Premium supplier module for customers who have approved orders.
+- Contact area focused on relationship officer support.
 
 ## Run locally
 1. Install dependencies:
@@ -25,9 +25,9 @@ This repository contains a starter **Expo React Native** mobile app for **Quest 
    - iOS simulator/device: `npm run ios`
    - Web preview: `npm run web`
 
-## Next steps
-- Add customer onboarding and authentication.
-- Build separate service flows for each financing product.
-- Integrate KYC workflow with NRC/passport capture.
-- Add application status tracking and document uploads.
-- Integrate payment collection and disbursement channels.
+## Next premium features to build
+- Supplier verification workflow for approved local orders.
+- Smart eligibility scoring and limit recommendations.
+- Upload center for LPOs, invoices, and contracts.
+- Live application status timeline with push notifications.
+- In-app repayments, statements, and account manager chat.
